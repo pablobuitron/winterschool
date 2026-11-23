@@ -1054,7 +1054,7 @@ const SeminarsSection: React.FC = () => (
           </p>
 
           <h3 className="text-lg font-semibold leading-snug mt-1">
-            AI and transport
+            Designing for the Unpredictable: New AI Error Modes and Explainable AI
           </h3>
         </div>
 
@@ -1064,7 +1064,10 @@ const SeminarsSection: React.FC = () => (
           </p>
 
           <p className="mt-2 text-base leading-relaxed">
-            TBA
+            The shift to Generative AI has radically altered a key concept in Interaction Design: human error.
+            Historically, incorrect user actions have been categorized through deterministic frameworks, where errors were observable physical actions—the classic "wrong click".
+            As AI generates plausible but sometimes flawed responses, users face new error modes such as misalignment of goals, manipulation, disruption of conversation flows, and context gaps. These undesired outcomes are significantly harder to detect than traditional errors.
+            This workshop explores the concept of Operational Explainable AI (XAI) as a design tool to mitigate this risk. Through a hands-on exercise based on the Construal Level Theory (CLT), participants will redesign everyday AI applications, calibrating algorithmic visibility to balance transparency, cognitive load, and user trust.
           </p>
         </div>
       </div>
