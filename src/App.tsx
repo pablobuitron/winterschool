@@ -1245,6 +1245,35 @@ const SeminarsSection: React.FC = () => (
         </div>
       </div>
 
+      {/* ---------- Giovanni Caruso---------- */}
+      <div>
+        <p className="text-xl font-semibold">Giovanni Caruso</p>
+
+        <p className="text-base text-gray-600 mt-1">
+          Domus Academy <br /> Milano, Italy
+        </p>
+
+        <div className="mt-4">
+          <p className="text-sm font-semibold uppercase tracking-wide text-gray-500">
+            Title
+          </p>
+
+          <h3 className="text-lg font-semibold leading-snug mt-1">
+            AI functional fixedness and the challenge of designing beyond efficiency
+          </h3>
+        </div>
+
+        <div className="mt-6">
+          <p className="text-sm font-semibold uppercase tracking-wide text-gray-500">
+            Abstract
+          </p>
+
+          <p className="mt-2 text-base leading-relaxed">
+            The seminar examines what drives design students, even when explicitly invited to move beyond utility in AI artefact design, to drift back toward efficiency-driven outcomes. Drawing on two workshop series, it traces this recurring pattern across five annotated cases and identifies the cultural, cognitive, and material forces sustaining it. Building on the theory of functional fixedness, the authors extend the concept from the individual object to a structural, cultural level, offering a new theoretical lens for understanding designers' relationship to AI. The seminar closes by sketching directions for future pedagogical inquiry aimed at disrupting this condition.
+          </p>
+        </div>
+      </div>
+
     </div>
   </SectionWrapper>
 );
