@@ -37,4 +37,9 @@ jobs:
         run: echo 'cldws2027.uninettunouniversity.net' > dist/CNAME
 
       - name: Deploy to gh-pages
-        run: npx gh-pages -d dist -u "github-actions-bot <support+actions@github.com>"
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: gh-pages
+          force_orphan: true
