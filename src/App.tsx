@@ -50,6 +50,7 @@ function App() {
     'Committees',
     'Lecturers',
     'Seminars',
+    'Pre-School',
     'Working Groups',
     'Posters',
     'Program',
@@ -86,6 +87,8 @@ function App() {
         return <LecturersSection />;
       case 'seminars':
         return <SeminarsSection />;
+      case 'pre-school':
+        return <PreSchoolSection />;
       case 'working-groups':
         return <WorkingGroupsSection />;
       case 'posters':
@@ -1271,6 +1274,300 @@ const SeminarsSection: React.FC = () => (
           <p className="mt-2 text-base leading-relaxed">
             The seminar examines what drives design students, even when explicitly invited to move beyond utility in AI artefact design, to drift back toward efficiency-driven outcomes. Drawing on two workshop series, it traces this recurring pattern across five annotated cases and identifies the cultural, cognitive, and material forces sustaining it. Building on the theory of functional fixedness, the authors extend the concept from the individual object to a structural, cultural level, offering a new theoretical lens for understanding designers' relationship to AI. The seminar closes by sketching directions for future pedagogical inquiry aimed at disrupting this condition.
           </p>
+        </div>
+      </div>
+
+
+    </div>
+  </SectionWrapper>
+);
+
+
+/* ---------- PRE-SCHOOL ---------- */
+const PreSchoolSection: React.FC = () => (
+  <SectionWrapper title="Pre-School">
+    <div className="max-w-5xl mx-auto text-gray-800 space-y-12">
+
+      <p className="text-base leading-relaxed">
+        The Pre-School session, held on Monday, February 1, 2027, is dedicated
+        to contributions from PhD candidates working across computational
+        learning, design, psychology, artificial intelligence and related
+        interdisciplinary fields.
+      </p>
+
+      {/* ---------- EVA LOPRIENO ---------- */}
+      <div className="border-b border-gray-200 pb-10">
+        <p className="text-xl font-semibold">
+          Eva Loprieno
+        </p>
+
+        <p className="text-base text-gray-600 mt-1">
+          PhD Candidate in Cognitive Design, ISIA Firenze
+        </p>
+
+        <div className="mt-4">
+          <p className="text-sm font-semibold uppercase tracking-wide text-gray-500">
+            Title
+          </p>
+
+          <h3 className="text-lg font-semibold leading-snug mt-1">
+            Cognitive Design as a Critical Stance: Towards a Shared Vocabulary
+          </h3>
+        </div>
+
+        <div className="mt-6">
+          <p className="text-sm font-semibold uppercase tracking-wide text-gray-500">
+            Abstract
+          </p>
+
+          <div className="mt-2 text-base leading-relaxed space-y-4">
+            <p>
+              This talk introduces Cognitive Design as a critical stance, not
+              as a method. It directs design attention to the cognitive and
+              emotional experience of the people who work within technical and
+              organisational systems, and asks how that experience can be named
+              and discussed.
+            </p>
+
+            <p>
+              The argument builds on a workshop on cognitive issues held in
+              collaboration with doctoral students in Service Design at
+              Sapienza Università di Roma.
+            </p>
+
+            <p>
+              The talk proposes that such a stance benefits from a shared
+              vocabulary. Cognitive Design is still developing a stable
+              position within design and a terminology common to researchers
+              and practitioners. It is therefore necessary to first define the
+              tools this discipline examines in the field of design, and only
+              then to ask how we might design.
+            </p>
+
+            <p>
+              The starting point is cognitive friction: the situations in which
+              human agents, automated systems and digital environments generate
+              cognitive load and progressively erode agency. These phenomena
+              are increasingly visible as AI-supported and immersive systems
+              shape decisions and behaviour, which makes the question timely.
+            </p>
+
+            <p>
+              The discussion will ask what a shared vocabulary should make
+              visible, which terms hold across disciplines such as design and
+              cognitive psychology, and where their meanings diverge.
+              Divergences are treated as a result to be documented, not as a
+              problem to be removed.
+            </p>
+
+            <p>
+              The slot combines a talk with a fifteen-minute individual
+              exercise, in which each participant gives a definition to a few
+              words they find relevant to the theme. The session aims to give
+              participants a usable language for Cognitive Design in the design
+              field and to test its limits.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      {/* ---------- CARMELA SPORTELLI ---------- */}
+      <div className="border-b border-gray-200 pb-10">
+        <p className="text-xl font-semibold">
+          Carmela Sportelli
+        </p>
+
+        <p className="text-base text-gray-600 mt-1">
+          Faculty of Psychology, International Telematic University UNINETTUNO,
+          Rome, Italy
+        </p>
+
+        <div className="mt-4">
+          <p className="text-sm font-semibold uppercase tracking-wide text-gray-500">
+            Title
+          </p>
+
+          <h3 className="text-lg font-semibold leading-snug mt-1">
+            Designing Psychosocial Intervention Procedures: Conversational
+            Storytelling, Counter-Speech, and Future AI Integration
+          </h3>
+        </div>
+
+        <div className="mt-6">
+          <p className="text-sm font-semibold uppercase tracking-wide text-gray-500">
+            Abstract
+          </p>
+
+          <p className="mt-2 text-base leading-relaxed">
+            This talk explores how digital intervention procedures can be
+            designed to address complex psychosocial challenges, ranging from
+            countering online hate speech to fostering awareness around sexism
+            and racism. Building on psychosocial theories of attitude change,
+            bystander intervention, and moral disengagement, we examine
+            concrete applications of interactive chat-based interventions,
+            such as Brillamenti (targeting gender-based hate speech) and
+            Giramenti (addressing racial hate speech), to show how
+            conversational storytelling can promote prosocial bystander
+            counter-speech without triggering defensive reactance. Drawing on
+            self-persuasion, role modeling, and intergroup contact via
+            conversational agents, we discuss how non-judgmental,
+            dialogue-driven environments reduce perceived persuasive pressure,
+            having the potential to strengthen personal responsibility, and
+            equip users with constructive counter-speech strategies and moral
+            alternatives. At the same time, user experience findings highlight
+            important design trade-offs involving cognitive load, pacing, and
+            script rigidity, opening key questions on the future integration of
+            artificial intelligence, including Large Language Models (LLMs).
+            While generative AI offers promising pathways toward adaptive,
+            personalized dialogue, it also introduces methodological and
+            ethical challenges regarding experimental control, standardization,
+            and participant safety, pointing toward hybrid architectures that
+            balance transparency and protection with conversational
+            responsiveness.
+          </p>
+        </div>
+      </div>
+
+      {/* ---------- KHIRA ALOULOU & LOTTA STRAUBE ---------- */}
+      <div className="border-b border-gray-200 pb-10">
+        <p className="text-xl font-semibold">
+          Khira Aloulou and Lotta Straube
+        </p>
+
+        <p className="text-base text-gray-600 mt-1">
+          Department of General Psychology and Methodology,
+          Otto-Friedrich-University of Bamberg
+          <br />
+          Lotta Straube: Coburg University of Applied Sciences and Arts,
+          Kronach
+        </p>
+
+        <div className="mt-4">
+          <p className="text-sm font-semibold uppercase tracking-wide text-gray-500">
+            Title
+          </p>
+
+          <h3 className="text-lg font-semibold leading-snug mt-1">
+            Working at the Crossroad of Disciplines: What Does Design Need and
+            What Does It Have to Offer?
+          </h3>
+        </div>
+
+        <div className="mt-6">
+          <p className="text-sm font-semibold uppercase tracking-wide text-gray-500">
+            Abstract
+          </p>
+
+          <div className="mt-2 text-base leading-relaxed space-y-4">
+            <p>
+              This talk is a discussion of possibilities when it comes to
+              enhancing and leveraging design’s interdisciplinarity as a
+              resource for social and environmental impact. Building on the
+              premises of Communicative Umwelt as a psychological concept
+              (Carbon, 2026), we discuss concrete examples of dynamic interplay
+              between human agents such as designers and consumers, design
+              artefacts and institutional structures.
+            </p>
+
+            <p>
+              Through a two-fold structure in this talk we argue what design
+              needs and what it has to offer. The first section consists of
+              examples where design is better developed through data-driven
+              approaches. Namely how we can strive for social inclusion and
+              sustainable design by means of continuous user feedback. In
+              addition, we highlight how interprofessional collaboration can
+              lead to more pertinent design outcomes. The examples we’ll be
+              presenting are drawing from practical experiences in the
+              healthcare and fashion sectors.
+            </p>
+
+            <p>
+              The second section examines how design&apos;s contribution goes
+              beyond the material artifact. In fact, “Design Thinking” has
+              gained a lot of popularity and has become a buzzword that
+              corporations like to use to promote their innovative spirit.
+              However, thinking as a designer is not limited to a sales pitch.
+              It is the management of complex and uncertain situations. It’s
+              also the use of constraints as motors for innovation and to think
+              through systems rather than fixed elements. Designers’
+              familiarity with complex problems makes their expertise valuable
+              not only for what it has to offer in terms of artefacts but also
+              in terms of guiding societal transformation.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      {/* ---------- PABLO BUITRON ---------- */}
+      <div>
+        <p className="text-xl font-semibold">
+          Pablo Buitron
+        </p>
+
+        <p className="text-base text-gray-600 mt-1">
+          PhD Candidate, International Telematic University UNINETTUNO, Rome,
+          Italy
+        </p>
+
+        <div className="mt-4">
+          <p className="text-sm font-semibold uppercase tracking-wide text-gray-500">
+            Title
+          </p>
+
+          <h3 className="text-lg font-semibold leading-snug mt-1">
+            From Heterogeneous Data to Reliable Predictions: Designing
+            Physics-Aware Machine Learning for Remote Sensing
+          </h3>
+        </div>
+
+        <div className="mt-6">
+          <p className="text-sm font-semibold uppercase tracking-wide text-gray-500">
+            Abstract
+          </p>
+
+          <div className="mt-2 text-base leading-relaxed space-y-4">
+            <p>
+              Machine learning models increasingly combine heterogeneous
+              sources of information, yet predictive performance alone does not
+              guarantee that a model has learned meaningful relationships. This
+              is particularly evident in remote sensing applications, where
+              satellite observations, meteorological variables, soil
+              properties and field measurements describe the same physical
+              system at different spatial and temporal scales.
+            </p>
+
+            <p>
+              This talk presents the problem through the development of machine
+              learning models for crop yield prediction using multi-source
+              agricultural data. The discussion focuses on a practical
+              question: how can a learning system be designed so that its
+              predictions are not only accurate, but also consistent with the
+              structure and physical constraints of the problem?
+            </p>
+
+            <p>
+              Starting from conventional machine learning baselines, the talk
+              explores the role of feature engineering, temporal information,
+              spatial grouping, model validation and interpretability in
+              identifying when a model is learning genuine patterns and when
+              it is exploiting accidental correlations in the data. Particular
+              attention is given to the integration of domain knowledge into
+              the learning process, moving toward physics-aware approaches in
+              which known relationships and constraints can guide model design
+              and evaluation.
+            </p>
+
+            <p>
+              The session will use examples from remote sensing and precision
+              agriculture to illustrate a broader challenge in computational
+              learning: designing models that remain interpretable, robust and
+              scientifically meaningful when confronted with complex
+              real-world data. The goal is to encourage participants to think
+              beyond model accuracy and consider how the structure of a
+              problem should influence the way a learning system is built,
+              tested and ultimately trusted.
+            </p>
+          </div>
         </div>
       </div>
 
