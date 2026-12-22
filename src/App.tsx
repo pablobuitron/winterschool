@@ -1212,6 +1212,75 @@ const SeminarsSection: React.FC = () => (
         </div>
       </div>
 
+      {/* ---------- Fabio Antonio Figoli & Lucia Rosa Elena Rampino ---------- */}
+      <div className="border-b border-gray-200 pb-10">
+        <p className="text-xl font-semibold">
+          Fabio Antonio Figoli
+          <br />
+          Lucia Rosa Elena Rampino
+        </p>
+
+        <p className="text-base text-gray-600 mt-1">
+          Politecnico di Milano
+        </p>
+
+        <div className="mt-4">
+          <p className="text-sm font-semibold uppercase tracking-wide text-gray-500">
+            Title
+          </p>
+
+          <h3 className="text-lg font-semibold leading-snug mt-1">
+            Making Room for Friction: A Design Strategy for Human-Centred AI
+          </h3>
+        </div>
+
+        <div className="mt-6">
+          <p className="text-sm font-semibold uppercase tracking-wide text-gray-500">
+            Abstract
+          </p>
+
+          <div className="mt-2 text-base leading-relaxed space-y-4">
+            <p>
+              As generative AI becomes increasingly integrated into professional
+              workflows, much of its development focuses on making interactions
+              faster, easier, and more seamless. While these are valuable goals,
+              reducing friction is not always synonymous with improving the quality
+              of human–AI interaction. In some contexts, moments of hesitation,
+              questioning, or deliberate effort can play an important role in
+              supporting human agency, critical thinking, and professional judgement.
+            </p>
+
+            <p>
+              Friction, usually seen as a flaw to design away, can instead be used
+              deliberately in human–AI interaction to help keep people and their work
+              at the centre of the workflow. It can shape how much time and effort a
+              task takes, which decisions stay in people’s hands and which tools they
+              use. Many of these possibilities remain unexplored, and we invite
+              participants to investigate them with us.
+            </p>
+
+            <p>
+              Research on slow technology and productive friction has focused on how
+              friction can help people think critically about AI and develop AI
+              literacy, especially in education. We argue that it can also shape how
+              AI is designed and integrated into professional workflows. Designing
+              for friction can encourage more deliberate choices about when and how
+              AI should support human activities, rather than simply automate them.
+              It can also help practitioners remain actively engaged in their work
+              and accountable for the results.
+            </p>
+
+            <p>
+              The seminar combines a one-hour lecture with a one-hour hands-on
+              workshop. In the lecture, we’ll look at how people use AI in creative
+              work and where friction already arises. In the workshop, participants
+              will use real industry challenges to sketch how friction could guide
+              the design of a new class of human-AI interaction.
+            </p>
+          </div>
+        </div>
+      </div>
+
       {/* ---------- Paolo Spada ---------- */}
       <div>
         <p className="text-xl font-semibold">Paolo Spada</p>
