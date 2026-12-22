@@ -199,21 +199,18 @@ const SectionWrapper: React.FC<{
 /* ---------- HOME ---------- */
 const HomeSection: React.FC = () => (
   <>
-    <section className="relative bg-[#666666] text-[#17172F] py-10 lg:py-12">
-      <div className="max-w-7xl mx-auto px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+    <section className="relative bg-[#666666] text-[#17172F] py-10 lg:py-12 overflow-x-hidden">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
 
           {/* ---------- LEFT CONTENT ---------- */}
-          <div className="flex flex-col justify-center">
+          <div className="flex flex-col justify-center min-w-0">
 
             {/* First line */}
             <p
-              className="mb-5"
+              className="mb-5 text-[16px] leading-[24px] font-bold"
               style={{
                 fontFamily: "'Courier New', Courier, monospace",
-                fontSize: '16px',
-                lineHeight: '24px',
-                fontWeight: 700,
               }}
             >
               International and Interdisciplinary winter school on
@@ -221,11 +218,9 @@ const HomeSection: React.FC = () => (
 
             {/* Main title */}
             <h1
-              className="font-bold mb-7"
+              className="font-bold mb-7 text-[40px] sm:text-[56px] lg:text-[72px] leading-[1.05]"
               style={{
                 fontFamily: "'Courier New', Courier, monospace",
-                fontSize: '72px',
-                lineHeight: '1.05',
               }}
             >
               Computational
@@ -237,11 +232,9 @@ const HomeSection: React.FC = () => (
 
             {/* Subtitle */}
             <p
-              className="font-bold mb-10"
+              className="font-bold mb-10 text-[22px] sm:text-[24px] lg:text-[26px] leading-[1.3]"
               style={{
                 fontFamily: "'Courier New', Courier, monospace",
-                fontSize: '26px',
-                lineHeight: '1.3',
               }}
             >
               Practical Experiments
